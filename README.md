@@ -3,6 +3,8 @@
 A responsive online store built with **HTML, CSS and vanilla JavaScript** (no frameworks). Users can browse a product catalog, search, filter and sort products, manage a shopping cart and place an order through a validated checkout form.
 
 **Live demo:** https://pranith1804.github.io/ecommerce-web-app/
+![Product catalog](docs/home.png)
+![Shopping cart](docs/cart.png)
 
 ## Features
 - Product catalog with search, category filter and sorting (price, rating)
